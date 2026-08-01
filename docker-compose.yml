@@ -1,0 +1,10 @@
+services:
+  marimo:
+    build: .
+    ports:
+      - "2721:2721"
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./tmp:/app/tmp
+    init: true
+    restart: unless-stopped
